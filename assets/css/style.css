@@ -2723,7 +2723,7 @@ hr {
     font-family: "Barlow", sans-serif;
     position: relative;
     display: inline-block;
-    padding-left: 50px;
+    padding-left: 10px;
     line-height: 2.1;
     letter-spacing: 0.3em;
     position: relative
@@ -3163,6 +3163,12 @@ hr {
     .gallery-img {
         height: 170px !important; /* height cho điện thoại */
     }
+}
+.gallery-img{
+    position: relative;
+    height: 565px;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 .gallery-area .single-gallery .thumb-content-box {
